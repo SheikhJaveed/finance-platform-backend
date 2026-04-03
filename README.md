@@ -37,28 +37,28 @@ A backend API for managing users, financial records, and displaying dashboard su
 ### Setup
 
 1. **Install Dependencies**
-   \`\`\`bash
+```bash
    npm install
-   \`\`\`
+```
 
 2. **Configure Environment Variables**
    The project has an automated `.env` file created. Please update `.env` with your actual Postgres database connection string in `DATABASE_URL`.
    For example:
-   \`\`\`
+```bash
    DATABASE_URL="postgresql://user:password@localhost:5432/finance_db?schema=public"
-   \`\`\`
+```
 
 3. **Initialize Database**
    Push the Prisma schema to your database to generate tables, and then run the included seed script to populate mock users and data.
-   \`\`\`bash
+```bash
    npx prisma db push
    node prisma/seed.js
-   \`\`\`
+```
 
 4. **Start the Server**
-   \`\`\`bash
+```bash
    npm run dev
-   \`\`\`
+```
 
 ### Testing the API
 
